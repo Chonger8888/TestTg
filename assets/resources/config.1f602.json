@@ -1,0 +1,46 @@
+{
+    "importBase": "import",
+    "nativeBase": "native",
+    "name": "resources",
+    "deps": [],
+    "uuids": [
+        "47839864-5c4f-4ade-8a05-3fbeccd95016",
+        "47839864-5c4f-4ade-8a05-3fbeccd95016@6c48a",
+        "47839864-5c4f-4ade-8a05-3fbeccd95016@f9941"
+    ],
+    "paths": {
+        "47839864-5c4f-4ade-8a05-3fbeccd95016": [
+            "bg",
+            "cc.ImageAsset"
+        ],
+        "47839864-5c4f-4ade-8a05-3fbeccd95016@6c48a": [
+            "bg/texture",
+            "cc.Texture2D",
+            1
+        ],
+        "47839864-5c4f-4ade-8a05-3fbeccd95016@f9941": [
+            "bg/spriteFrame",
+            "cc.SpriteFrame",
+            1
+        ]
+    },
+    "scenes": {},
+    "packs": {},
+    "versions": {
+        "import": [
+            "47839864-5c4f-4ade-8a05-3fbeccd95016",
+            "dbac2",
+            "47839864-5c4f-4ade-8a05-3fbeccd95016@6c48a",
+            "60cb6",
+            "47839864-5c4f-4ade-8a05-3fbeccd95016@f9941",
+            "3d68f"
+        ],
+        "native": [
+            "47839864-5c4f-4ade-8a05-3fbeccd95016",
+            "45e7d"
+        ]
+    },
+    "redirect": [],
+    "debug": true,
+    "extensionMap": {}
+}

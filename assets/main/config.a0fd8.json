@@ -1,0 +1,38 @@
+{
+    "importBase": "import",
+    "nativeBase": "native",
+    "name": "main",
+    "deps": [
+        "resources"
+    ],
+    "uuids": [
+        "3f5613a2-b58c-4c69-80b6-7c51f75e589b",
+        "47839864-5c4f-4ade-8a05-3fbeccd95016@f9941",
+        "fd8ec536-a354-4a17-9c74-4f3883c378c8"
+    ],
+    "paths": {
+        "fd8ec536-a354-4a17-9c74-4f3883c378c8": [
+            "db:/internal/default_renderpipeline/builtin-forward",
+            "cc.RenderPipeline"
+        ]
+    },
+    "scenes": {
+        "db://assets/scene.scene": "3f5613a2-b58c-4c69-80b6-7c51f75e589b"
+    },
+    "packs": {},
+    "versions": {
+        "import": [
+            "3f5613a2-b58c-4c69-80b6-7c51f75e589b",
+            "5a1ec",
+            "fd8ec536-a354-4a17-9c74-4f3883c378c8",
+            "731f4"
+        ],
+        "native": []
+    },
+    "redirect": [
+        "47839864-5c4f-4ade-8a05-3fbeccd95016@f9941",
+        "0"
+    ],
+    "debug": true,
+    "extensionMap": {}
+}
